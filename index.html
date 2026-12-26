@@ -100,7 +100,6 @@ h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.8rem,6.5vw,5.2rem);f
 .stats .si:nth-child(1){--d:0s}
 .stats .si:nth-child(2){--d:.08s}
 .stats .si:nth-child(3){--d:.16s}
-.stats .si:nth-child(4){--d:.24s}
 .sn{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.5rem,5.5vw,2.1rem);font-weight:700;background:linear-gradient(90deg,var(--or),var(--bl2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .sl{font-size:.7rem;color:var(--mu);text-transform:uppercase;letter-spacing:.09em;margin-top:.25rem}
 @media(max-width:600px){.stats{grid-template-columns:1fr}.si{border-right:none;border-bottom:1px solid var(--brd)}}
@@ -132,7 +131,6 @@ section{padding:6.5rem 5vw}
 .pc{background:var(--bg3);border-radius:12px;border:1px solid var(--brd);overflow:hidden;cursor:pointer;transition:transform .4s cubic-bezier(.16,1,.3,1),border-color .4s cubic-bezier(.16,1,.3,1),box-shadow .4s cubic-bezier(.16,1,.3,1)}
 .pc:hover{transform:translateY(-6px);border-color:var(--or);box-shadow:0 16px 32px rgba(0,0,0,.35)}
 .pthumb{width:100%;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background-size:cover;background-position:center}
-.pc.short .pthumb{aspect-ratio:9/16;max-height:180px}
 .thumb-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.5) 100%);pointer-events:none}
 .pplay{position:relative;z-index:2;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .35s cubic-bezier(.16,1,.3,1),filter .35s cubic-bezier(.16,1,.3,1);box-shadow:0 4px 18px rgba(0,0,0,.4)}
 .pc:hover .pplay{transform:scale(1.14);filter:brightness(1.15)}
@@ -142,10 +140,9 @@ section{padding:6.5rem 5vw}
 .ptype{font-size:.67rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--or);background:rgba(255,90,26,.1);border-radius:4px;padding:.15rem .45rem}
 .pgcta{text-align:center;margin-top:2.8rem}
 .pgcta p{color:var(--mu);font-size:.88rem;margin-bottom:1.2rem}
-@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:500px){.pgrid{grid-template-columns:1fr}}
 
-/* VIDEO PLAYER — tap anywhere to pause/resume */
+/* VIDEO PLAYER */
 .vid-wrap{position:relative;width:100%;height:100%;cursor:pointer}
 .vid-wrap video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
 .vid-tap-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) scale(0);width:60px;height:60px;border-radius:50%;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:transform .15s ease,opacity .25s ease;opacity:0}
@@ -161,7 +158,7 @@ section{padding:6.5rem 5vw}
 .sthumb{width:100%;aspect-ratio:9/16;max-height:220px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background-size:cover;background-position:center}
 @media(max-width:700px){#sgrid{grid-template-columns:repeat(2,1fr)}}
 
-/* TESTIMONIALS — photo grid, 3:4 ratio. Drop your own client photos into each .tmc <img src> */
+/* TESTIMONIALS */
 #testimonials{background:var(--bg)}
 .tmgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.8rem}
 .tmc{border-radius:12px;overflow:hidden;border:1px solid var(--brd);background:var(--bg3);transition:transform .4s cubic-bezier(.16,1,.3,1),border-color .4s cubic-bezier(.16,1,.3,1)}
@@ -175,10 +172,9 @@ section{padding:6.5rem 5vw}
 .tminfo{padding:.8rem .85rem .9rem}
 .tmquote{font-size:.7rem;font-style:italic;color:var(--mu2);line-height:1.4;margin-bottom:.35rem}
 .tmname{font-family:'Space Grotesk',sans-serif;font-size:.8rem;font-weight:600;color:var(--tx);line-height:1.2}
-.tmrole{font-size:.66rem;color:var(--mu2);margin-top:.1rem}
 @media(max-width:700px){.tmgrid{grid-template-columns:repeat(2,1fr)}}
 
-/* WHY — cards trimmed to half size */
+/* WHY */
 .wgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:3rem}
 .wc{background:var(--bg2);border:1px solid var(--brd);border-radius:14px;padding:1.1rem 1.3rem;transition:border-color .4s cubic-bezier(.16,1,.3,1),transform .4s cubic-bezier(.16,1,.3,1)}
 .wc:hover{border-color:rgba(255,90,26,.3);transform:translateY(-3px)}
@@ -216,23 +212,15 @@ footer p{color:var(--mu);font-size:.77rem}
 /* REVEAL */
 .rv{opacity:0;transform:translateY(28px);filter:blur(6px);transition:opacity .9s cubic-bezier(.16,1,.3,1) var(--d,0s),transform .9s cubic-bezier(.16,1,.3,1) var(--d,0s),filter .9s cubic-bezier(.16,1,.3,1) var(--d,0s)}
 .rv.on{opacity:1;transform:translateY(0);filter:blur(0)}
-
-/* Headings ease in on scroll too, slightly quicker than cards */
 .sh,.ey,.sd,.phq,.phb{opacity:0;transform:translateY(18px);filter:blur(4px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1),filter .8s cubic-bezier(.16,1,.3,1)}
 .sh.on,.ey.on,.sd.on,.phq.on,.phb.on{opacity:1;transform:translateY(0);filter:blur(0)}
-.thc .wt{margin-top:.8rem}
-.thgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2.8rem}
+
+/* THUMBNAILS */
 .th{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--brd);background:var(--bg3);display:flex;align-items:center;justify-content:center;color:var(--mu);font-size:.8rem}
 .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-@media(max-width:700px){.thgrid{grid-template-columns:1fr}}
-.hthumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-bottom:2rem}
-.hthumbs figcaption{font-size:.75rem;color:var(--mu2);margin-top:.4rem}
-body.ready .hi>.hthumbs{animation-delay:.36s}
-@media(max-width:700px){.hthumbs{grid-template-columns:repeat(2,1fr)}#hero{padding-top:6.5rem}}
 .tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
-@media(max-width:700px){.tgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.tgrid{grid-template-columns:repeat(2,1fr)}#hero{padding-top:6.5rem}}
 .ttext{font-family:'Space Grotesk',sans-serif;font-size:1.3rem;font-weight:700;color:var(--tx);text-align:center;padding:0 .6rem;line-height:1.2}
-.tmc.next{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1rem;text-decoration:none;color:var(--tx)}
 </style>
 </head>
 <body>
@@ -286,7 +274,16 @@ body.ready .hi>.hthumbs{animation-delay:.36s}
 
 <div class="twrap"><div class="tinner" id="ticker"></div></div>
 
-<section id="services"><div class="ey">Services</div><h2 class="sh">What I Do.</h2><div class="wgrid"><div class="wc rv"><div class="wnum">01</div><div class="wt">Ideation &amp; Strategy</div><p class="wd">Topic research, video concepts and a clear content direction.</p></div><div class="wc rv"><div class="wnum">02</div><div class="wt">Video Editing</div><p class="wd">Long-form, talking-head videos, Shorts and Reels.</p></div><div class="wc rv"><div class="wnum">03</div><div class="wt">Thumbnails &amp; Packaging</div><p class="wd">Titles and thumbnails that make the promise clear.</p></div><div class="wc rv"><div class="wnum">04</div><div class="wt">Publishing Support</div><p class="wd">Descriptions, uploading and scheduling.</p></div></div></section>
+<section id="services">
+  <div class="ey">Services</div>
+  <h2 class="sh">What I Do.</h2>
+  <div class="wgrid">
+    <div class="wc rv"><div class="wnum">01</div><div class="wt">Ideation &amp; Strategy</div><p class="wd">Topic research, video concepts and a clear content direction.</p></div>
+    <div class="wc rv"><div class="wnum">02</div><div class="wt">Video Editing</div><p class="wd">Long-form, talking-head videos, Shorts and Reels.</p></div>
+    <div class="wc rv"><div class="wnum">03</div><div class="wt">Thumbnails &amp; Packaging</div><p class="wd">Titles and thumbnails that make the promise clear.</p></div>
+    <div class="wc rv"><div class="wnum">04</div><div class="wt">Publishing Support</div><p class="wd">Descriptions, uploading and scheduling.</p></div>
+  </div>
+</section>
 
 <section id="portfolio">
   <div class="ey">Selected Work</div>
@@ -297,14 +294,31 @@ body.ready .hi>.hthumbs{animation-delay:.36s}
     <div class="shorts-label">Shorts &amp; Motion</div>
     <div id="sgrid"></div>
   </div>
-  <div class="shorts-section"><div class="shorts-label">Thumbnails</div><div class="tgrid"><div class="sc rv"><div class="sthumb th"><span class="ttext">STOP LOSING VIEWERS</span><img src="assets/thumbnails/thumb1.jpg" alt="Thumbnail 1" onerror="this.remove()"></div></div><div class="sc rv"><div class="sthumb th"><span class="ttext">FIX YOUR HOOK</span><img src="assets/thumbnails/thumb2.jpg" alt="Thumbnail 2" onerror="this.remove()"></div></div><div class="sc rv"><div class="sthumb th"><span class="ttext">BEFORE vs AFTER</span><img src="assets/thumbnails/thumb3.jpg" alt="Thumbnail 3" onerror="this.remove()"></div></div><div class="sc rv"><div class="sthumb th"><span class="ttext">WHY THEY LEAVE</span><img src="assets/thumbnails/thumb4.jpg" alt="Thumbnail 4" onerror="this.remove()"></div></div></div></div>
+  <div class="shorts-section">
+    <div class="shorts-label">Thumbnails</div>
+    <div class="tgrid">
+      <div class="sc rv"><div class="sthumb th"><span class="ttext">STOP LOSING VIEWERS</span><img src="assets/thumbnails/thumb1.jpg" alt="Thumbnail 1" onerror="this.remove()"></div></div>
+      <div class="sc rv"><div class="sthumb th"><span class="ttext">FIX YOUR HOOK</span><img src="assets/thumbnails/thumb2.jpg" alt="Thumbnail 2" onerror="this.remove()"></div></div>
+      <div class="sc rv"><div class="sthumb th"><span class="ttext">BEFORE vs AFTER</span><img src="assets/thumbnails/thumb3.jpg" alt="Thumbnail 3" onerror="this.remove()"></div></div>
+      <div class="sc rv"><div class="sthumb th"><span class="ttext">WHY THEY LEAVE</span><img src="assets/thumbnails/thumb4.jpg" alt="Thumbnail 4" onerror="this.remove()"></div></div>
+    </div>
+  </div>
   <div class="pgcta">
     <p>Want results like these for your channel?</p>
     <a href="#contact" class="btor">Let's Talk →</a>
   </div>
 </section>
 
-<section id="process"><div class="ey">My Approach</div><h2 class="sh">From Idea to Published.</h2><div class="wgrid"><div class="wc rv"><div class="wnum">01</div><div class="wt">Understand</div><p class="wd">Your channel, audience and goals.</p></div><div class="wc rv"><div class="wnum">02</div><div class="wt">Plan</div><p class="wd">Topics and a clear direction for each video.</p></div><div class="wc rv"><div class="wnum">03</div><div class="wt">Produce</div><p class="wd">Editing, captions and supporting visuals.</p></div><div class="wc rv"><div class="wnum">04</div><div class="wt">Publish</div><p class="wd">Packaging and scheduling, kept consistent.</p></div></div></section>
+<section id="process">
+  <div class="ey">My Approach</div>
+  <h2 class="sh">From Idea to Published.</h2>
+  <div class="wgrid">
+    <div class="wc rv"><div class="wnum">01</div><div class="wt">Understand</div><p class="wd">Your channel, audience and goals.</p></div>
+    <div class="wc rv"><div class="wnum">02</div><div class="wt">Plan</div><p class="wd">Topics and a clear direction for each video.</p></div>
+    <div class="wc rv"><div class="wnum">03</div><div class="wt">Produce</div><p class="wd">Editing, captions and supporting visuals.</p></div>
+    <div class="wc rv"><div class="wnum">04</div><div class="wt">Publish</div><p class="wd">Packaging and scheduling, kept consistent.</p></div>
+  </div>
+</section>
 
 <section id="testimonials">
   <div class="ey">Client Love</div>
@@ -315,6 +329,10 @@ body.ready .hi>.hthumbs{animation-delay:.36s}
       <div class="tminfo"><div class="tmquote">"Edits hooked our viewers instantly."</div><div class="tmname">Awa K. Penn</div></div>
     </div>
     <div class="tmc rv">
+      <div class="tmimg"><img src="assets/images/client2.jpg" alt="John Wick"></div>
+      <div class="tminfo"><div class="tmquote">"Retention jumped within weeks."</div><div class="tmname">John Wick</div></div>
+    </div>
+    <div class="tmc rv">
       <div class="tmimg"><img src="assets/images/client3.jpg" alt="Relivin"></div>
       <div class="tminfo"><div class="tmquote">"Fast, clean, and on-brand every time."</div><div class="tmname">Relivin</div></div>
     </div>
@@ -322,7 +340,6 @@ body.ready .hi>.hthumbs{animation-delay:.36s}
       <div class="tmimg"><img src="assets/images/client4.jpg" alt="Techdropdown"></div>
       <div class="tminfo"><div class="tmquote">"Best editing partner we've worked with."</div><div class="tmname">Techdropdown</div></div>
     </div>
-    <a href="#contact" class="tmc rv next"><div class="wt">Your channel could be next</div><p class="wd">Ask for a free sample edit →</p></a>
   </div>
 </section>
 
@@ -408,7 +425,7 @@ document.querySelectorAll('#nl a').forEach(a=>a.addEventListener('click',()=>{
   hamBtn.classList.remove('open');
 }));
 
-// Subtle ambient parallax on hero glow — fine pointers only, respects reduced motion
+// Hero glow parallax
 const heroBg = document.querySelector('.hbg');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(heroBg && !reduceMotion && window.matchMedia('(pointer:fine)').matches){
@@ -425,8 +442,7 @@ let th='';
 for(let i=0;i<4;i++) titems.forEach(x=>{th+=`<span>${x}</span><span class="tsep"> ◆ </span>`;});
 document.getElementById('ticker').innerHTML=th;
 
-// ─── FIRST-FRAME POSTER via canvas ───────────────────────────────────────────
-// Hidden video se pehla frame capture karke canvas-dataURL poster bana deta hai
+// Video ka pehla frame poster banata hai
 function capturePoster(src, callback) {
   const v = document.createElement('video');
   v.src = src;
@@ -434,7 +450,6 @@ function capturePoster(src, callback) {
   v.muted = true;
   v.playsInline = true;
   v.crossOrigin = 'anonymous';
-  // metadata load hone ke baad 0.1s pe seek karo
   v.addEventListener('loadedmetadata', () => { v.currentTime = 0.1; });
   v.addEventListener('seeked', () => {
     const c = document.createElement('canvas');
@@ -444,23 +459,18 @@ function capturePoster(src, callback) {
     try {
       callback(c.toDataURL('image/jpeg', 0.85));
     } catch(e) {
-      // CORS error pe silently fail — dark bg hi rahega
       callback(null);
     }
-    v.src = ''; // free karo
+    v.src = '';
   });
   v.load();
 }
 
-// ─── TAP-ANYWHERE PLAYER ─────────────────────────────────────────────────────
-// thumbEl ke andar video inject karo — poore area pe tap se pause/resume
+// Tap se play / pause
 function playInline(thumbEl, src) {
-  if (thumbEl.querySelector('video')) return; // already playing
-
-  // Play button aur overlay hata do
+  if (thumbEl.querySelector('video')) return;
   thumbEl.innerHTML = '';
 
-  // Wrapper div banao
   const wrap = document.createElement('div');
   wrap.className = 'vid-wrap';
 
@@ -469,13 +479,10 @@ function playInline(thumbEl, src) {
   vid.preload = 'auto';
   vid.autoplay = true;
   vid.playsInline = true;
-  // controls OFF — tap se control karenge
   vid.controls = false;
 
-  // Pause/Play icon overlay
   const icon = document.createElement('div');
   icon.className = 'vid-tap-icon';
-  // Play SVG (default — dikhega jab paused ho)
   const playSVG = `<svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3" fill="#fff"/></svg>`;
   const pauseSVG = `<svg viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" fill="#fff"/><rect x="14" y="4" width="4" height="16" fill="#fff"/></svg>`;
 
@@ -487,7 +494,6 @@ function playInline(thumbEl, src) {
     iconTimer = setTimeout(() => icon.classList.remove('show'), 600);
   }
 
-  // Tap karo — pause ya resume
   wrap.addEventListener('click', () => {
     if (vid.paused) {
       vid.play();
@@ -504,7 +510,7 @@ function playInline(thumbEl, src) {
   thumbEl.style.background = '#000';
 }
 
-// ─── CARD BUILDER ─────────────────────────────────────────────────────────────
+// Card builder
 function buildCard(container, v, cardClass, thumbClass, index) {
   const el = document.createElement('div');
   el.className = cardClass + ' rv';
@@ -512,7 +518,7 @@ function buildCard(container, v, cardClass, thumbClass, index) {
 
   const thumb = document.createElement('div');
   thumb.className = thumbClass;
-  thumb.style.background = '#15192b'; // default dark bg
+  thumb.style.background = '#15192b';
 
   const overlay = document.createElement('div');
   overlay.className = 'thumb-overlay';
@@ -533,19 +539,19 @@ function buildCard(container, v, cardClass, thumbClass, index) {
   el.appendChild(info);
   container.appendChild(el);
 
-  // Thumbnail image ho to wahi, warna video ka pehla frame
-  const name = v.video.split('/').pop().replace('.mp4','');
-  const setBg = url => { if (url) thumb.style.backgroundImage = `url(${url})`; };
-  const img = new Image();
-  img.onload = () => setBg(img.src);
-  img.onerror = () => capturePoster(v.video, setBg);
-  img.src = `assets/thumbnails/${name}.jpg`;
+  // Pehla frame poster ke taur pe set karo
+  capturePoster(v.video, (poster) => {
+    if (poster) {
+      thumb.style.backgroundImage = `url(${poster})`;
+      thumb.style.backgroundSize = 'cover';
+      thumb.style.backgroundPosition = 'center';
+    }
+  });
 
-  // Click pe inline video play karo
   thumb.addEventListener('click', () => playInline(thumb, v.video));
 }
 
-// ─── PORTFOLIO CARDS ──────────────────────────────────────────────────────────
+// Long form
 const vids = [
   {video:'assets/videos/long1.mp4',title:'RJ Edit — Vol. 1',type:'Long Form',ac:'#FF5A1A'},
   {video:'assets/videos/long2.mp4',title:'RJ Edit — Vol. 2',type:'Long Form',ac:'#2B6EFF'},
@@ -555,7 +561,7 @@ const vids = [
 const pg = document.getElementById('pgrid');
 vids.forEach((v,i) => buildCard(pg, v, 'pc', 'pthumb', i));
 
-// ─── SHORTS ROW ───────────────────────────────────────────────────────────────
+// Short form
 const shorts = [
   {video:'assets/videos/short1.mp4',title:'Reel #1',type:'Short',ac:'#FF5A1A'},
   {video:'assets/videos/short2.mp4',title:'Reel #2',type:'Short',ac:'#FF7A40'},
@@ -565,7 +571,7 @@ const shorts = [
 const sg = document.getElementById('sgrid');
 shorts.forEach((v,i) => buildCard(sg, v, 'sc', 'sthumb', i));
 
-// ─── SCROLL REVEAL ────────────────────────────────────────────────────────────
+// Scroll reveal
 const rvs = document.querySelectorAll('.rv, .sh, .ey, .sd, .phq, .phb');
 const obs = new IntersectionObserver(entries => {
   entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); }});
